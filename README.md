@@ -13,7 +13,7 @@
 
 **InstagramDownloader** is a simple, open-source PHP tool that extracts media (images and videos) from public Instagram posts by parsing Open Graph meta tags. Perfect for educational purposes, prototypes, or small-scale projects.
 
-**Also available in:** [Python](https://github.com/mikesmith-ge/instagram-media-downloader-python) | **PHP** (you are here)
+**Also available in:** [Python](https://github.com/instaboost-com/instagram-media-downloader-python) | **PHP** (you are here)
 
 ## ✨ Features
 
@@ -37,7 +37,7 @@ use Instaboost\Tools\InstagramDownloader;
 
 ### Option 2: Clone Repository
 ```bash
-git clone https://github.com/mikesmith-ge/instagram-media-downloader-php.git
+git clone https://github.com/instaboost-com/instagram-media-downloader-php.git
 cd instagram-media-downloader-php
 ```
 
@@ -137,29 +137,20 @@ This is a **basic scraper** with several important limitations:
 
 ### 🚀 Need More?
 
-**For production use cases, bypassing rate limits, accessing stories, private content, or building commercial applications**, we recommend using a professional API solution:
+This tool only downloads public media. If you want to grow an Instagram account (followers, likes and views), that is what **[Instaboost](https://instaboost.com/instagram)** does.
 
-👉 **[Instaboost API](https://instaboost.ge/en/instagram)** – Enterprise-grade Instagram data API with:
-- ✅ Unlimited rate limits
-- ✅ Stories, Reels, and IGTV support
-- ✅ Private account access (with authorization)
-- ✅ Full metadata extraction
-- ✅ Multi-image carousel support
-- ✅ 99.9% uptime SLA
-- ✅ Dedicated support
-
-[**Learn more →**](https://instaboost.ge)
+[**Learn more →**](https://instaboost.com/)
 
 ## 🔄 Related Projects
 
 Looking for other implementations?
 
-- **[Python Version](https://github.com/mikesmith-ge/instagram-media-downloader-python)** – Same functionality in Python
-- **[TikTok Downloader (PHP)](https://github.com/mikesmith-ge/tiktok-video-downloader-php)** – Extract TikTok videos
-- **[TikTok Downloader (Node.js)](https://github.com/mikesmith-ge/tiktok-video-downloader-nodejs)** – TikTok downloader in JavaScript
-- **[YouTube Shorts Downloader (Python)](https://github.com/mikesmith-ge/youtube-shorts-downloader-python)** – Download YouTube Shorts
-- **[YouTube Shorts Downloader (PHP)](https://github.com/mikesmith-ge/youtube-shorts-downloader-php)** – YouTube in PHP
-- **[YouTube Shorts Downloader (Node.js)](https://github.com/mikesmith-ge/youtube-shorts-downloader-nodejs)** – YouTube in JavaScript
+- **[Python Version](https://github.com/instaboost-com/instagram-media-downloader-python)** – Same functionality in Python
+- **[TikTok Downloader (PHP)](https://github.com/instaboost-com/tiktok-video-downloader-php)** – Extract TikTok videos
+- **[TikTok Downloader (Node.js)](https://github.com/instaboost-com/tiktok-video-downloader-nodejs)** – TikTok downloader in JavaScript
+- **[YouTube Shorts Downloader (Python)](https://github.com/instaboost-com/youtube-shorts-downloader-python)** – Download YouTube Shorts
+- **[YouTube Shorts Downloader (PHP)](https://github.com/instaboost-com/youtube-shorts-downloader-php)** – YouTube in PHP
+- **[YouTube Shorts Downloader (Node.js)](https://github.com/instaboost-com/youtube-shorts-downloader-nodejs)** – YouTube in JavaScript
 - More tools coming soon!
 
 
@@ -179,7 +170,7 @@ This tool is for **educational purposes only**. Scraping Instagram may violate t
 
 - 🐛 **Found a bug?** [Open an issue](../../issues)
 - 💡 **Have a suggestion?** [Start a discussion](../../discussions)
-- 🚀 **Need enterprise features?** [Visit Instaboost](https://instaboost.ge/en)
+- 🚀 **Want to grow your account?** [Visit Instaboost](https://instaboost.com/)
 
 ---
 
